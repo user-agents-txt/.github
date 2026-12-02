@@ -20,10 +20,11 @@ One pattern per line. Ready for `grep`, firewalls, WAFs and log filters.
 
 ### 🧰 Projects
 
-| Project | What it is |
-|---|---|
-| [**user.agents.txt**](https://github.com/user-agents-txt/user.agents.txt) | Bot user-agent lists by purpose: AI bots, search engines, SEO tools, monitoring, link previews, feed readers, archivers and HTTP clients. Plain text and JSON, plus a tiny npm package with `isBot()` and `category()`. |
-| [**ai-bots-db**](https://github.com/ai-bots-db/ai-bots-db) *(sister project)* | The open database of AI crawlers & bots: who runs each one, its official IP ranges, and how to block it. |
+**[user.agents.txt](https://github.com/user-agents-txt/user.agents.txt)**<br>
+Bot user-agent lists by purpose: AI bots, search engines, SEO tools, monitoring, link previews, feed readers, archivers and HTTP clients. Plain text and JSON, plus a tiny npm package with `isBot()` and `category()`.
+
+**[ai-bots-db](https://github.com/ai-bots-db/ai-bots-db)**<br>
+The open database of AI crawlers & bots: who runs each one, its official IP ranges, and how to block it.
 
 ### 🚀 Use it in one minute
 
