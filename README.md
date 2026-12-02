@@ -1,6 +1,6 @@
 # user-agents-txt/.github
 
-Organization-wide files for [user-agents.txt](https://github.com/user-agents-txt/user.agents.txt).
+Organization-wide files for [user-agents.txt](https://github.com/user-agents-txt/user-agents.txt).
 
 | File | Purpose |
 |---|---|

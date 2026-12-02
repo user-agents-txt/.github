@@ -12,7 +12,7 @@ This project follows the [Contributor Covenant, version 2.1](https://www.contrib
 ## Reporting
 
 If you experience or witness unacceptable behavior, contact the maintainers privately through a
-[GitHub security advisory](https://github.com/user-agents-txt/user.agents.txt/security/advisories/new) (marked "Code of conduct")
+[GitHub security advisory](https://github.com/user-agents-txt/user-agents.txt/security/advisories/new) (marked "Code of conduct")
 or by messaging a maintainer directly. All reports are handled confidentially.
 
 Maintainers may remove, edit or reject comments, commits, code, issues and other contributions that do not follow

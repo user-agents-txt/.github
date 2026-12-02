@@ -4,7 +4,7 @@
 
 Please **do not** open a public issue for security problems.
 Use **GitHub private vulnerability reporting** on the affected repository (Security tab → "Report a vulnerability"),
-for example [user.agents.txt](https://github.com/user-agents-txt/user.agents.txt/security/advisories/new).
+for example [user-agents.txt](https://github.com/user-agents-txt/user-agents.txt/security/advisories/new).
 
 We aim to acknowledge reports within 3 days and to fix confirmed issues as quickly as possible.
 
